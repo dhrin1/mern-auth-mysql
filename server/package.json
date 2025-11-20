@@ -3,10 +3,10 @@
   "version": "1.0.0",
   "type": "commonjs",
   "scripts": {
-    "dev": "ts-node-dev --respawn --transpile-only src/index.ts",
-    "start": "ts-node src/index.ts",
-    "build": "tsc",
-    "start:prod": "node dist/index.js",
+    "dev": "node init && ts-node-dev --respawn --transpile-only src/index.ts",
+    "start": "node init && ts-node src/index.ts",
+    "build": "node init && tsc",
+    "start:prod": "node init && node dist/index.js",
     "migration:run": "ts-node src/run-migrations.ts"
   },
   "dependencies": {
